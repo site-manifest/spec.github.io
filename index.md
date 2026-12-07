@@ -145,5 +145,5 @@ Keep `<meta>` tags lightweight by placing structured facts and question-answer p
 
 ## Attribution & License
 
-* **Co-Inventors:** Atul Jindal and Bryant Burciaga
+* **Inventors:** Atul Jindal and Bryant Burciaga
 * **License:** Open for public adoption, implementation, and community feedback under CC BY 4.0 / MIT.
